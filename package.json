@@ -1,7 +1,7 @@
 {
   "name": "@stackline/grunt-contrib-copy",
   "description": "Copy files and folders",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "Grunt Team",
     "url": "http://gruntjs.com/"
@@ -56,5 +56,8 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org"
+  },
+  "overrides": {
+    "glob@>=7.0.0 <8.0.0": "14.0.9"
   }
 }
